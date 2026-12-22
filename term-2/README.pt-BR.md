@@ -1,12 +1,12 @@
+# 2º bimestre
 
-## 📋 Cronograma - 2 Bimestre
+[English](README.md)
 
-
-| Menção | Atividade | Data Entrega |Link | Obs|
-|--------|-----|-----|-|-|
-| M1 | Site aleatório | 20/06/2026 |[Abrir](https://github.com/etecvav26-1C2-03/portfolio-pw/tree/main/02-Bimestre/eduardo-guilherme/Suco-Premium)|Eduardo e Guilherme |
-| M2 | Site da profissão | 20/06/2026 | [Abrir](https://github.com/etecvav26-1C2-03/portfolio-pw/tree/main/02-Bimestre/eduardo-guilherme/site-profiss%C3%A3o)|Eduardo e Guilherme |
-| M3 | Site aleatório | 20/06/2026 |[Abrir](https://github.com/etecvav26-1C2-03/portfolio-pw/tree/main/02-Bimestre/felipe-gabriel/html-tags)|Felipe e Gabriel |
-| M4 | Site da profissão | 20/06/2026 | [Abrir](https://github.com/etecvav26-1C2-03/portfolio-pw/tree/main/02-Bimestre/felipe-gabriel/site-web-designer)|Felipe e Gabriel |
-| M5 | Site final | 06/07/2026 | [Abrir](https://github.com/etecvav26-1C2-03/portfolio-pw/tree/main/02-Bimestre/Projeto-Final)|Eduardo. Felipe, Gabriel e Guilherme |
-| M6 | Análise do Github do grupo | 25/06/2026 | Abrir |N/A |
+| Menção | Atividade | Data de entrega | Link | Quem |
+|---|---|---|---|---|
+| M1 | Site aleatório (Suco Premium) | 20/06/2026 | [abrir](01-random-site/eduardo-guilherme) | Eduardo e Guilherme |
+| M2 | Site da profissão | 20/06/2026 | [abrir](02-profession-site/eduardo-guilherme) | Eduardo e Guilherme |
+| M3 | Site aleatório (tags HTML) | 20/06/2026 | [abrir](01-random-site/felipe-gabriel) | Felipe e Gabriel |
+| M4 | Site da profissão (web designer) | 20/06/2026 | [abrir](02-profession-site/felipe-gabriel) | Felipe e Gabriel |
+| M5 | Site final | 06/07/2026 | [abrir](03-final-project) | Eduardo, Felipe, Gabriel e Guilherme |
+| M6 | Análise do GitHub do grupo | 25/06/2026 | - | N/A |
