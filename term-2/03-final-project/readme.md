@@ -53,4 +53,4 @@ Basta abrir `templates/index.html` no navegador. Os caminhos de CSS e imagens s√
 
 ## Reposit√≥rio
 
-[github.com/etecvav26-1C2-03/portfolio-pw](https://github.com/etecvav26-1C2-03/portfolio-pw/tree/main/02-Bimestre/Projeto-Final)
+[github.com/etecvav26-1C2-03/portfolio-pw-i](https://github.com/etecvav26-1C2-03/portfolio-pw-i/tree/main/term-2/03-final-project)
