@@ -22,4 +22,4 @@ Every site is plain HTML and CSS. Open the `index.html` of the site you want in 
 ## Credits
 
 - Felipe Barbosa Santos, Eduardo Bargueiras, Gabriel Fernandes Barbarini and Richard Murilo.
-- Guilherme Lakonski and Cauan Souza, who were part of the group in 2026.
+- Guilherme Lakonski, who was part of the group in 2026.

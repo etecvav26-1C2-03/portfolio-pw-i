@@ -22,4 +22,4 @@ Todos os sites são HTML e CSS puros. Abra o `index.html` do site que quiser no 
 ## Créditos
 
 - Felipe Barbosa Santos, Eduardo Bargueiras, Gabriel Fernandes Barbarini e Richard Murilo.
-- Guilherme Lakonski e Cauan Souza, que fizeram parte do grupo em 2026.
+- Guilherme Lakonski, que fez parte do grupo em 2026.
